@@ -1,5 +1,5 @@
 {% set name = "prophecy-build-tool" %}
-{% set version = "1.4.6" %}
+{% set version = "1.4.8" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 2defbccb95e6e835039a72e824e14a7c25e4244e22efcc3ca24ffeb1d3fc2936
+  sha256: 83992cb7b2fb7bfbae7ad49f85900821994a2110a91ab9c2dd939cfa335c83fd
 
 build:
   entry_points:
@@ -36,7 +36,7 @@ requirements:
     - google-cloud-secret-manager >=2.22.0,<2.23.0
     - google-cloud-storage ==2.10.0
     - pydantic >=1.10,<2.0
-    - pydantic-yaml >=1.4,<2
+    - pydantic-yaml >=1.4,<1.8
     - boto3 >=1.34.120,<1.35.0
     - tenacity ==8.2.3
     - gitpython
