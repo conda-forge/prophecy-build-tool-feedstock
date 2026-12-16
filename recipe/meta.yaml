@@ -1,5 +1,5 @@
 {% set name = "prophecy-build-tool" %}
-{% set version = "1.4.9" %}
+{% set version = "1.4.10" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: e26a58d19f37138d9d086a0c885bc3abb8a6e546b4e358395b923831cc6d9470
+  sha256: f555d4d2a25c1f0c08a74e26818ed73537252c3e9d7484000b5e72e327d73322
 
 build:
   entry_points:
